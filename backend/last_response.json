@@ -1,0 +1,15 @@
+{
+  "label": "NO (Normal)",
+  "probability": 0.365,
+  "features": {
+    "mean_pupil": 380.5982716331345,
+    "median_pupil": 403.8896484375,
+    "std_pupil": 49.474907968121165,
+    "min_pupil": 273.213623046875,
+    "max_pupil": 437.6873474121094,
+    "range_pupil": 164.47372436523438,
+    "constriction_speed": 0.31102815580197135,
+    "latency_frames": 54
+  },
+  "url": "http://127.0.0.1:5000/uploads/normal3.mp4"
+}
